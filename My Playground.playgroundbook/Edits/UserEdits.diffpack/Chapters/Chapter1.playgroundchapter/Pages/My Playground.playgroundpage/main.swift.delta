@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>Diffs</key>
+	<array>
+		<dict>
+			<key>ModifiedContent</key>
+			<string>func swap&lt;T&gt;( a : inout T ,  b : inout T ){
+    (a,b) = (b,a)
+}
+var a = 12 ,b = 30
+print("a", a, "b", b)
+//swap(&amp;a,&amp;b)
+swap(&amp;a,&amp;b)
+print("a", a, "b", b)
+
+func callMe(index : Int){
+
+    if index &lt;= 0 {
+        return 
+    }
+   print("Rishabh")
+    callMe(index: index - 1)
+}
+
+callMe(index: 5)
+
+
+
+struct Character{
+    var name : String? 
+    var id : String? 
+}
+func loops (){
+    //classic for loop
+    print("Classic Loops")
+    for i in 0...10 {
+        print(i)
+    }
+    let numbers = [1,2,3,4,5,6,7]
+    // advance for loop
+    print("Advance Loops")
+    for num in numbers {
+        print(num)
+    }
+
+     
+}
+loops()
+</string>
+			<key>ModifiedRange</key>
+			<string>{0, 623}</string>
+			<key>OriginalContent</key>
+			<string>
+</string>
+			<key>OriginalRange</key>
+			<string>{0, 1}</string>
+		</dict>
+	</array>
+	<key>FormatVersion</key>
+	<integer>2</integer>
+</dict>
+</plist>
